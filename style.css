@@ -1,0 +1,39 @@
+ .container {
+    /* width: 1000px; */
+    /* height: 700px; */
+    /* border: 2px solid red; */
+    padding: 100px; 
+ }
+ .child-1{
+    display: inline-block;
+    width:300px;
+    margin: 20px;
+     /* height: 600px;  */
+    /* border: 2px solid yellowgreen; */
+}
+    
+.child-2{
+     display: inline-block;
+    width:300px;
+    margin: 20px;
+    /* height: 600px; */
+    /* border: 2px solid yellowgreen; */
+}
+.child-3{
+     display: inline-block;
+    width:300px;
+    margin: 20px;
+    /* height: 600px; */
+    /* border: 2px solid yellowgreen; */
+}
+.child-4{
+     display: inline-block;
+    width:300px;
+    margin: 20px;
+    /* height: 600px; */
+    /* border: 2px solid yellowgreen; */
+}
+img{
+    width: 100%;
+
+}
